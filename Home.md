@@ -4,4 +4,5 @@ The binary packages are [hosted on Launchpad](https://launchpad.net/~dlech/+arch
 To install, first add the PPA and then install the package.
 
     sudo apt-add-repository ppa:dlech/dotnet
+    sudo apt update
     sudo apt install docfx
